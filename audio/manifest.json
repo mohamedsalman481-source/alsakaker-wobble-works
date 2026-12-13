@@ -1,0 +1,48 @@
+{
+  "creator": "Kevin MacLeod",
+  "acquired_from": "https://incompetech.com/",
+  "tracks": [
+    {
+      "file": "monkeys-spinning-monkeys.mp3",
+      "title": "Monkeys Spinning Monkeys",
+      "artist": "Kevin MacLeod",
+      "isrc": "USUAN1400011",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "duration_seconds": 125.136,
+      "size_bytes": 1502309,
+      "sha256": "23d52c4c056b4d62f5a8533ce14530a07ae8c1203d404d557e6dba4372c284cd",
+      "game_copy_changes": "Loudness normalized, mono MP3 at 96 kbps, 32000 Hz; attached artwork omitted.",
+      "attribution": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSource: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011\nChanges: loudness normalized; transcoded to mono 96 kbps MP3. Playback loops the full track."
+    },
+    {
+      "file": "scheming-weasel.mp3",
+      "title": "Scheming Weasel (faster version)",
+      "artist": "Kevin MacLeod",
+      "isrc": "USUAN1100085",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100085",
+      "duration_seconds": 89.172,
+      "size_bytes": 1070749,
+      "sha256": "55c682b20939cd8aebaa227abe7e8ed74ab634f47eda41216698abe3e184e38b",
+      "game_copy_changes": "Loudness normalized, mono MP3 at 96 kbps, 32000 Hz; attached artwork omitted.",
+      "attribution": "\"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSource: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100085\nChanges: loudness normalized; transcoded to mono 96 kbps MP3. Playback loops the full track."
+    },
+    {
+      "file": "sneaky-snitch.mp3",
+      "title": "Sneaky Snitch",
+      "artist": "Kevin MacLeod",
+      "isrc": "USUAN1100772",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "duration_seconds": 136.692,
+      "size_bytes": 1640970,
+      "sha256": "dcc4bb501774353bbd4a2c2ec9f84f0491d57270fb0ae700e94869c919d57c97",
+      "game_copy_changes": "Loudness normalized, mono MP3 at 96 kbps, 32000 Hz; attached artwork omitted.",
+      "attribution": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/\nSource: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772\nChanges: loudness normalized; transcoded to mono 96 kbps MP3. Playback loops the full track."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "https://incompetech.com/music/royalty-free/pieces.json",
+  "tracks": [
+    {
+      "title": "Monkeys Spinning Monkeys",
+      "filename": "Monkeys Spinning Monkeys.mp3",
+      "length": "00:02:05",
+      "bpm": "144",
+      "isrc": "USUAN1400011"
+    },
+    {
+      "title": "Sneaky Snitch",
+      "filename": "Sneaky Snitch.mp3",
+      "length": "00:02:17",
+      "bpm": "87",
+      "isrc": "USUAN1100772"
+    },
+    {
+      "title": "Scheming Weasel (faster version)",
+      "filename": "Scheming Weasel faster.mp3",
+      "length": "00:01:29",
+      "bpm": "168",
+      "isrc": "USUAN1100085"
+    }
+  ]
+}
